@@ -8,9 +8,10 @@
   --bg: #ffffff;
   --bg-alt: #f7f9fc;
   --radius: 16px;
-  --shadow: 0 8px 30px rgba(0,0,0,0.08);
+  --shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
   --transition: all 0.3s ease;
 }
+
 * {
   margin: 0;
   padding: 0;
@@ -23,6 +24,7 @@ body {
   line-height: 1.6;
   background: var(--bg);
 }
+
 a {
   text-decoration: none;
   color: inherit;
@@ -38,6 +40,7 @@ img {
   margin: 0 auto;
   padding: 0 24px;
 }
+
 header {
   position: fixed;
   top: 0;
@@ -47,4 +50,24 @@ header {
   backdrop-filter: blur(12px);
   z-index: 1000;
   border-bottom: 1px solid #eee;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 72px;
+}
+
+.logo {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: var(blue);
+  letter-spacing: -0.5px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 36px;
+  list-style: none;
 }
